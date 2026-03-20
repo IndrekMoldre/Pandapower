@@ -1,0 +1,1298 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:cim="http://iec.ch/TC57/CIM100#" xmlns:entsoe="http://iec.ch/TC57/CIM100-European#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><md:FullModel rdf:about="urn:uuid:7c95e09d-f54f-4b17-9025-acc39df3eb5d">
+    <md:Model.description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Test description.</md:Model.description>
+    <md:Model.scenarioTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-01T19:30:00Z</md:Model.scenarioTime>
+    <md:Model.created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-27T14:14:02.114562Z</md:Model.created>
+    <md:Model.version rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</md:Model.version>
+    <md:Model.profile rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0</md:Model.profile>
+    <md:Model.modelingAuthoritySet rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ree.es/OperationalPlanning</md:Model.modelingAuthoritySet>
+  </md:FullModel>
+  <cim:BaseVoltage rdf:ID="_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5">
+    <cim:IdentifiedObject.name>_BV_4</cim:IdentifiedObject.name>
+    <cim:BaseVoltage.nominalVoltage rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20</cim:BaseVoltage.nominalVoltage>
+  </cim:BaseVoltage>
+  <cim:BaseVoltage rdf:ID="_48819a0f-0dc4-42a2-aca2-01c2ffb903f2">
+    <cim:IdentifiedObject.name>_BV_0</cim:IdentifiedObject.name>
+    <cim:BaseVoltage.nominalVoltage rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4</cim:BaseVoltage.nominalVoltage>
+  </cim:BaseVoltage>
+    <cim:ConnectivityNode rdf:ID="_81bddb1c-c902-43b6-aab7-0210fd15a657">
+    <cim:IdentifiedObject.name>B650</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_a45d8b3c-371c-4153-a29b-aad1ed5175d0"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_f2e9cdde-c4db-43a5-ac51-76e6b1d92ff3">
+    <cim:IdentifiedObject.name>B633</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_a0dfb606-2ee4-49d6-bf24-a3ca700b8fe6"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_d298a1e9-34f1-42d8-81b8-25840f083c4f">
+    <cim:IdentifiedObject.name>B634</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_de396b39-0048-4a5f-ab64-830b7a6dc3c1"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_61ffd9dd-1f3c-4bb7-92ab-ae6c6629705d">
+    <cim:IdentifiedObject.name>B645</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_a2ac78d4-6599-489e-ae73-cce79d6b6cb7"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_19c8ba48-1c23-4651-97d7-99056a589c95">
+    <cim:IdentifiedObject.name>B646</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_a2ac78d4-6599-489e-ae73-cce79d6b6cb7"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_00f5a1ab-4c4e-4cfb-83d7-f627270ef670">
+    <cim:IdentifiedObject.name>B652</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_b8c1c6b8-77c5-45c2-9a27-893fb935d2e8"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957">
+    <cim:IdentifiedObject.name>B671</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_be4a2d52-f36f-4e8d-aa36-c4501818c9d9"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_c1e8061c-a4b3-4d5b-9d05-71410b91d640">
+    <cim:IdentifiedObject.name>B675</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_27f6acd3-4164-4d88-abed-971f055a609f"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_827cf055-b49a-4e72-bb0b-d54e0d0a5e5d">
+    <cim:IdentifiedObject.name>B611</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_d51b4407-6f79-4d91-bdc0-ab3eb18bd241"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_054465e9-5c3e-46b9-bf77-a24c32c4f01e">
+    <cim:IdentifiedObject.name>B680</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_3cb0812d-6110-4bdd-8749-884a728b4683"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_9e55a64b-757f-42fd-b71b-c3256b55c55d">
+    <cim:IdentifiedObject.name>B632</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_6bb0ea5f-ee1b-4250-95ea-2b8cbd302d74"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:ID="_26cbbe11-e4f6-4680-90ac-10c7dc8533f2">
+    <cim:IdentifiedObject.name>B692</cim:IdentifiedObject.name>
+    <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_d7e0f099-d488-410a-b92b-c1744f456ce6"/>
+  </cim:ConnectivityNode>
+  <cim:GeographicalRegion rdf:ID="_c440bf5b-08e1-48b6-9f2f-013d30eb97ac">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Country 1</cim:IdentifiedObject.name>
+  </cim:GeographicalRegion>
+  <cim:SubGeographicalRegion rdf:ID="_8ef98ecd-d2e2-49d8-8e4f-81eebedcc552">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Community 1</cim:IdentifiedObject.name>
+    <cim:SubGeographicalRegion.Region rdf:resource="#_c440bf5b-08e1-48b6-9f2f-013d30eb97ac"/>
+  </cim:SubGeographicalRegion>
+  <cim:Substation rdf:ID="_fe747e73-5a4e-4651-b132-ec16ab05561e">
+    <cim:IdentifiedObject.name>SB1</cim:IdentifiedObject.name>
+    <cim:Substation.Region rdf:resource="#_8ef98ecd-d2e2-49d8-8e4f-81eebedcc552"/>
+  </cim:Substation>
+  <cim:Terminal rdf:ID="_c07ad260-1526-476c-aec7-283611357582">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_23e7c827-7ff1-4e51-8e66-6671cb0c442f"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_d298a1e9-34f1-42d8-81b8-25840f083c4f"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_0349d353-22ed-4d90-a98c-00c7fa46bd60">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_12b52b6a-8f55-4ca2-9338-09f0f3301f2c"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_61ffd9dd-1f3c-4bb7-92ab-ae6c6629705d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_d63d3444-75c8-4888-83ab-c79ab0c5957a">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_4d4c4b4c-a677-4a97-88b1-c8cc58bc559b"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_19c8ba48-1c23-4651-97d7-99056a589c95"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_0c5b04e6-c180-443d-ae27-de3b8d0cc389">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_1f898cef-c6f4-4fae-877a-4ad8a6b62252"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_00f5a1ab-4c4e-4cfb-83d7-f627270ef670"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_aecdb28f-2a63-434b-9528-46107a9c7447">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_248f9ed7-9698-493b-b4eb-82ae6de5b68b"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_006c9170-ee16-4a15-8029-821e2e06beb5">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_f20d697c-ac64-48de-895c-d21daddb9bf5"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_827cf055-b49a-4e72-bb0b-d54e0d0a5e5d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_0475a91d-84bd-42cf-935a-2067446afefd">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_72572a66-f4d3-4b33-9732-5fbbfc9fce18"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_81bddb1c-c902-43b6-aab7-0210fd15a657"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_6f2d6d81-a240-4dec-85c9-7b02919cc863">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_46044140-6c77-477b-a545-58f263c07180"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_2bd7fdfb-4fac-4ada-bb86-47808ecfe887">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_577f8ec1-47f1-4f12-82a0-bfcbf247da4f"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_c1e8061c-a4b3-4d5b-9d05-71410b91d640"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_7576e090-5c5f-4095-95f7-17d3ab2533b7">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_e858308c-f9c4-415e-831f-51827a35ec47"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_81bddb1c-c902-43b6-aab7-0210fd15a657"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_d1df69b3-a56b-46d4-927f-7f2b883bb9a2">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_e858308c-f9c4-415e-831f-51827a35ec47"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_61ffd9dd-1f3c-4bb7-92ab-ae6c6629705d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_c47b6346-c3bb-41df-b223-0b0001b29f9a">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_61ffd9dd-1f3c-4bb7-92ab-ae6c6629705d"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.BC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_ff8daec9-2486-49dd-8c53-8d7405730bec">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_19c8ba48-1c23-4651-97d7-99056a589c95"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.BC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_0a116291-4687-48de-a2eb-820e98055c9a">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_81bddb1c-c902-43b6-aab7-0210fd15a657"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_12912f39-11af-42a5-8504-5f7aa18a3934">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_f2e9cdde-c4db-43a5-ac51-76e6b1d92ff3"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_da95550b-8570-4946-a703-34c9b1507405">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_81bddb1c-c902-43b6-aab7-0210fd15a657"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_6493c49a-f137-4a3b-9c3a-a32576f6fe6c">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_aaee255a-8a94-4596-a796-5ca90941b898">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.AC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_577c8799-84c7-40e3-b451-a3a5870eab28">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_9e55a64b-757f-42fd-b71b-c3256b55c55d"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.AC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_ce7dfc3a-dd0a-426e-93d8-9cc56007d53c">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_8fe2977b-343f-4f28-b2cf-46dcef4828ef"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_9e55a64b-757f-42fd-b71b-c3256b55c55d"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_6a2036e3-c3ce-49f6-b13c-94c58b82ecae">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_8fe2977b-343f-4f28-b2cf-46dcef4828ef"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_827cf055-b49a-4e72-bb0b-d54e0d0a5e5d"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_84cd9bb8-eba5-4965-ae27-214e317084f4">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_9e55a64b-757f-42fd-b71b-c3256b55c55d"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_3395dba0-dbfb-4054-b88c-73f4c934c150">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_00f5a1ab-4c4e-4cfb-83d7-f627270ef670"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_f6a3e3e7-e1db-42c3-91cf-9eceb1bacb5c">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_201255a1-05eb-4cac-bf1d-fa121166b5d9">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_054465e9-5c3e-46b9-bf77-a24c32c4f01e"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_a209793e-64e3-47c8-b617-286534dc1fe8">
+    <cim:IdentifiedObject.name>XFM-1 - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_40149186-15dc-4531-86af-f151335b060f"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_f2e9cdde-c4db-43a5-ac51-76e6b1d92ff3"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d">
+    <cim:IdentifiedObject.name>XFM-1 - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_40149186-15dc-4531-86af-f151335b060f"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_d298a1e9-34f1-42d8-81b8-25840f083c4f"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_39ed5c8d-e09d-439a-8e63-3cddb321fd37">
+    <cim:IdentifiedObject.name>shunt@675 - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_52d03e4d-c430-4f38-87a1-e8038f844205"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_c1e8061c-a4b3-4d5b-9d05-71410b91d640"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_cf7405b6-2cdc-42ee-98fc-027ac26219f7">
+    <cim:IdentifiedObject.name>shunt@611 - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_e42caedb-d41c-421f-bc27-7582bf01c81d"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_827cf055-b49a-4e72-bb0b-d54e0d0a5e5d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_f222df95-52f4-4d8c-ad3b-e877c43b0de2">
+    <cim:IdentifiedObject.name>External grid@ - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_d0eec115-4f0f-4ac7-a64f-8b0aa5f6d676"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_81bddb1c-c902-43b6-aab7-0210fd15a657"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_f404d42a-dd3c-488b-991a-5fe44d2e2507">
+    <cim:IdentifiedObject.name>None - TNone</cim:IdentifiedObject.name>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_65697f88-de01-47b8-bf75-f45a55011d45"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_26cbbe11-e4f6-4680-90ac-10c7dc8533f2"/>
+  </cim:Terminal>
+  <cim:VoltageLevel rdf:ID="_de396b39-0048-4a5f-ab64-830b7a6dc3c1">
+    <cim:IdentifiedObject.name>VL 1</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_48819a0f-0dc4-42a2-aca2-01c2ffb903f2"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_a45d8b3c-371c-4153-a29b-aad1ed5175d0">
+    <cim:IdentifiedObject.name>VL 2</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_a0dfb606-2ee4-49d6-bf24-a3ca700b8fe6">
+    <cim:IdentifiedObject.name>VL 3</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_a2ac78d4-6599-489e-ae73-cce79d6b6cb7">
+    <cim:IdentifiedObject.name>VL 4</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_b8c1c6b8-77c5-45c2-9a27-893fb935d2e8">
+    <cim:IdentifiedObject.name>VL 5</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_be4a2d52-f36f-4e8d-aa36-c4501818c9d9">
+    <cim:IdentifiedObject.name>VL 6</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_27f6acd3-4164-4d88-abed-971f055a609f">
+    <cim:IdentifiedObject.name>VL 7</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_d51b4407-6f79-4d91-bdc0-ab3eb18bd241">
+    <cim:IdentifiedObject.name>VL 8</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_3cb0812d-6110-4bdd-8749-884a728b4683">
+    <cim:IdentifiedObject.name>VL 9</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_6bb0ea5f-ee1b-4250-95ea-2b8cbd302d74">
+    <cim:IdentifiedObject.name>VL 10</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:VoltageLevel rdf:ID="_d7e0f099-d488-410a-b92b-c1744f456ce6">
+    <cim:IdentifiedObject.name>VL 11</cim:IdentifiedObject.name>
+    <cim:VoltageLevel.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:VoltageLevel.Substation rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/></cim:VoltageLevel>
+  <cim:CurrentLimit rdf:ID="_b499196e-0cca-4de0-85f9-f05736b89e58">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_9907f5f4-0e56-45bd-835f-c603d88497b1"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_bb7ccc00-ed7f-4e20-9755-2db9813183b8">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_ab78e3e6-2bd9-4740-884c-d1589a8a95ea"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_c973a40b-49b3-4d45-aa97-656ef753fa6a">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_fa59d06c-8952-4214-bd04-3fcceb53509e"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_fef4e2db-897c-44f9-bc68-dd65260a5ef8">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_4bef7d8f-187b-44e2-ba36-d1f8b11eea19"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_b728702e-1c76-467f-a0b7-cc8271f56c94">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_0d0fe7ba-1f2c-450e-9c23-00c8520dfdad"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_e5dff6ee-6441-4ac5-b08f-fc87776438ef">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_f94d4eea-b020-485d-9585-181fa7e11d28"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_d80ca0ff-d400-43a8-a8a7-2401534f1f33">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_fbba7ac5-c827-42d5-9d28-7511a399136d"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_c94ea28f-c2d7-4507-9ddc-23e2193444fa">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_9be259de-a15f-4307-9643-c990cf1c02a2"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_637791a7-922d-4ec9-957b-85ed17fc5fa3">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_9683e29f-7dc7-41ec-b130-c1b57f354d06"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_b011fa60-22b9-494a-a658-8fcfe6aacb4f">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_8d8c7abe-029e-4c64-92c5-6bae81eeb079"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_736bc5f3-7a10-4196-b7fa-18e178dd9827">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_56705338-d17d-4d88-b8e8-7794018c8d13"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_01ae66a2-2d91-4812-8a35-cfd6cf647ecb">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_5e2f873d-b6cc-4328-92cc-55b2221ac1ca"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_188ae0d5-ccb6-4583-acc8-3800259918ae">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_f62ab485-1f89-456d-a658-7b1187d50fa3"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_318d7950-2be2-4707-aa6e-52f8338720ce">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_b2013efc-d263-44af-aed1-a0cb813a14a0"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_d8c7858a-4081-48dc-8971-3cb7d827beb2">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_e85c2056-50fe-476c-9067-a2fe0781de13"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_12280b5f-1640-4c9b-90f0-d2a8286b61fb">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_6d85a3ce-35df-4cfb-981b-a533844c6915"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_ce6158db-fc04-4828-9910-14b7a62c857e">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_865969aa-8201-4a1a-af15-e80bc0a062ba"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_2050f039-a250-415c-a615-7c94d78153ad">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_a613811d-3261-4440-b0cf-41aef9206636"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_e081b945-82d9-4104-8480-a62fd0bdff8a">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_3ef69ab2-2a8b-444e-9476-7848bda2f4c3"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_1f1db373-9cc6-4f46-bac5-6f955b4dc508">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_61dd4bcc-1600-44d4-b6d7-8212050b8edd"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_02156408-41e3-4d23-a8da-2f93d126086f">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_1d7b1d97-4346-42c8-af9c-286038c7a00c"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_dbaedcb9-6a90-46cb-9aeb-0ff4e5bb09e7">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_e8cc63df-e33b-41e7-b3ac-1f955183e773"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_f7337672-5759-47a8-8fc0-8c64a3a928ed">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_d9b07454-a49c-44ce-971a-ba91b952f2fe"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_cfbac862-5ccc-4d22-91ac-e43e890a5ab7">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_8298ee01-2835-4d6f-8654-1b90a439112e"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_fffd4e83-e3db-4da3-9b45-7feaaa0671b0">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_64d2be2d-1d1f-4759-b357-b876660fcd4a"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_241d8614-5b0b-4204-8e1e-57647de670f4">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_1d6db163-e073-4e93-a02f-80545e213c22"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_eb9e3101-7cb7-4721-950c-d9d8ea4f14be">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_96fb0828-4cac-4043-8e78-b991d3a18ad2"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_4f4d594e-0618-47d0-8a3e-b63c25ff9eb1">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_4f97b134-a6a2-446f-8977-ddf5eee77d93"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_9e6bb89b-53dd-486a-82a0-689365eb536e">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_9b85c14e-1aa1-41dc-bd1d-d9352592b52b"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_50ce24a2-03c5-4493-8f0a-a008acc06332">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_cd7a8670-d968-42a1-9481-ad521e934fcc"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_20f21034-0be5-46fa-b070-7abb4db9c354">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_12fe8953-08e8-4252-8584-cc94f2911dee"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_5a6c4d77-94a4-4b3d-98ca-da59c08fd16c">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_961dc471-2c59-404a-9bbf-e0abd6ae9511"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_9fbc303b-2b13-4fd4-b58e-95bfe51f2d32">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_3078f088-f7d3-467a-a5d5-8e7cd303363e"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_33c23d43-01a2-4ef6-9507-e368b2d8658f">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_dfa9f405-1dda-4b69-9dc1-1f7313347026"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_09626def-703f-4996-83be-ea2f34054a48">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_c4948fc2-68f2-47c7-bbcc-f92f8c2126b1"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_cd09f00b-7a4d-43b4-95ea-581e6470ab78">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_5b940c9f-9274-4a40-87bf-2fdad7ad5da9"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_4193c6ce-8c20-4dc5-aa8d-54a46118a8b4">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_ba36b223-f065-47e5-9c91-1606ae769f39"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_432adf1a-ce05-4146-953d-9a865851cc1a">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_1b6137a5-05a4-4557-ae5e-0ba7dd8f62a2"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_fe3e2679-6d8a-4b4a-8f45-a0d0e6df9d10">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_e80cb015-3ca0-429d-ab71-61c2e335c097"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_999ce3b9-8f18-46f9-9cd3-5c04ef3b5f63">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_f9aac8a7-825d-466a-a49a-58842057cd87"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_17fdf9bf-4b1e-4d69-a80e-ebd4459d6298">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_26b6e631-0df4-46eb-9241-4c50d2e24940"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_83167cb6-df21-4dca-a66a-76e1fbff20d7">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_db9255ff-156a-44b0-bfa4-9a6a6fae8833"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_c70d10f2-b3fe-4a70-92b3-8a70c1dc0276">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_343b31d3-1d58-47a5-8b5b-6ab73c3b65c7"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_1c5424ae-e3ec-4a08-afb9-dd800ae49323">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_14021e4f-eaa9-4509-b498-623d5f684d5d"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_abc3e082-31f2-402d-9a0c-5b7120914e8f">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_a57dea45-078e-47f5-b13a-a7697b58f81b"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_f186b0d8-e0c4-47ef-b9f6-c3a35c2aeaf1">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_47a98b40-abef-4014-b50b-1ffcff37c4d6"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_d296770d-dfa7-4300-9d23-448a9aca030d">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_9c065bb7-50e2-461b-95ec-c28e59089ea9"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">138.7861</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_505d2f12-e971-45f6-9160-0c537ae7fbec">
+    <cim:IdentifiedObject.description>Ratings for element Line - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Line - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_0bfec8ba-1eff-410f-ad4e-8135971c5a08"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">194.3006</cim:CurrentLimit.value>
+  </cim:CurrentLimit><cim:CurrentLimit rdf:ID="_0bc74b76-6a90-4bc4-95a2-6eb8163b5241">
+    <cim:IdentifiedObject.description>Ratings for element XFM-1 - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>XFM-1 - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_022c858f-b7f9-41a2-82df-5d876b2c0b74"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">69.3931</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_45c499da-632e-452c-932f-1724626c3738">
+    <cim:IdentifiedObject.description>Ratings for element XFM-1 - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>XFM-1 - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_aa1c407d-0d3d-4e93-b104-bf9895e1bf59"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">69.3931</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_5c5d87fe-100d-48e1-acc6-786f74889dba">
+    <cim:IdentifiedObject.description>Ratings for element XFM-1 - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>XFM-1 - T1 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_5ab3ce05-13d7-4529-9515-209f5ef3e2da"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">97.1503</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_b5044974-af4e-4833-8925-2106b86c1ec4">
+    <cim:IdentifiedObject.description>Ratings for element XFM-1 - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>XFM-1 - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_9a809e94-72bf-4a6e-8028-060d3885098c"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_030600a6-301c-4f72-8b59-3173539c9e66"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">601.4065</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_2eb812db-4586-4ec3-91f5-067ef64d6396">
+    <cim:IdentifiedObject.description>Ratings for element XFM-1 - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>XFM-1 - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_1315ba71-4b8d-4b16-a001-f92707c5680b"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_4da8d7ef-d185-477e-9ebf-1486773d94e9"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">601.4065</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:CurrentLimit rdf:ID="_60ae1183-ed6a-4c8f-bf87-c08f7973c207">
+    <cim:IdentifiedObject.description>Ratings for element XFM-1 - Limit</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>XFM-1 - T2 - CL-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>CL-1</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_b55f4e03-6a4a-4114-816c-2bc6b346cdb4"/>
+    <cim:OperationalLimit.OperationalLimitType rdf:resource="#_69a800ca-f09c-45a4-8b43-a4c8f82f8037"/>
+    <cim:CurrentLimit.value rdf:datatype="http://www.w3.org/2001/XMLSchema#float">841.9691</cim:CurrentLimit.value>
+  </cim:CurrentLimit>
+  <cim:OperationalLimitSet rdf:ID="_9907f5f4-0e56-45bd-835f-c603d88497b1">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_7576e090-5c5f-4095-95f7-17d3ab2533b7"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_ab78e3e6-2bd9-4740-884c-d1589a8a95ea">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_7576e090-5c5f-4095-95f7-17d3ab2533b7"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_fa59d06c-8952-4214-bd04-3fcceb53509e">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_7576e090-5c5f-4095-95f7-17d3ab2533b7"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_4bef7d8f-187b-44e2-ba36-d1f8b11eea19">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_d1df69b3-a56b-46d4-927f-7f2b883bb9a2"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_0d0fe7ba-1f2c-450e-9c23-00c8520dfdad">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_d1df69b3-a56b-46d4-927f-7f2b883bb9a2"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_f94d4eea-b020-485d-9585-181fa7e11d28">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_d1df69b3-a56b-46d4-927f-7f2b883bb9a2"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_fbba7ac5-c827-42d5-9d28-7511a399136d">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_c47b6346-c3bb-41df-b223-0b0001b29f9a"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_9be259de-a15f-4307-9643-c990cf1c02a2">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_c47b6346-c3bb-41df-b223-0b0001b29f9a"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_9683e29f-7dc7-41ec-b130-c1b57f354d06">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_c47b6346-c3bb-41df-b223-0b0001b29f9a"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_8d8c7abe-029e-4c64-92c5-6bae81eeb079">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_ff8daec9-2486-49dd-8c53-8d7405730bec"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_56705338-d17d-4d88-b8e8-7794018c8d13">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_ff8daec9-2486-49dd-8c53-8d7405730bec"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_5e2f873d-b6cc-4328-92cc-55b2221ac1ca">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_ff8daec9-2486-49dd-8c53-8d7405730bec"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_f62ab485-1f89-456d-a658-7b1187d50fa3">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_0a116291-4687-48de-a2eb-820e98055c9a"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_b2013efc-d263-44af-aed1-a0cb813a14a0">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_0a116291-4687-48de-a2eb-820e98055c9a"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_e85c2056-50fe-476c-9067-a2fe0781de13">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_0a116291-4687-48de-a2eb-820e98055c9a"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_6d85a3ce-35df-4cfb-981b-a533844c6915">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_12912f39-11af-42a5-8504-5f7aa18a3934"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_865969aa-8201-4a1a-af15-e80bc0a062ba">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_12912f39-11af-42a5-8504-5f7aa18a3934"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_a613811d-3261-4440-b0cf-41aef9206636">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_12912f39-11af-42a5-8504-5f7aa18a3934"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_3ef69ab2-2a8b-444e-9476-7848bda2f4c3">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_da95550b-8570-4946-a703-34c9b1507405"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_61dd4bcc-1600-44d4-b6d7-8212050b8edd">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_da95550b-8570-4946-a703-34c9b1507405"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_1d7b1d97-4346-42c8-af9c-286038c7a00c">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_da95550b-8570-4946-a703-34c9b1507405"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_e8cc63df-e33b-41e7-b3ac-1f955183e773">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_6493c49a-f137-4a3b-9c3a-a32576f6fe6c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_d9b07454-a49c-44ce-971a-ba91b952f2fe">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_6493c49a-f137-4a3b-9c3a-a32576f6fe6c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_8298ee01-2835-4d6f-8654-1b90a439112e">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_6493c49a-f137-4a3b-9c3a-a32576f6fe6c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_64d2be2d-1d1f-4759-b357-b876660fcd4a">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_aaee255a-8a94-4596-a796-5ca90941b898"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_1d6db163-e073-4e93-a02f-80545e213c22">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_aaee255a-8a94-4596-a796-5ca90941b898"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_96fb0828-4cac-4043-8e78-b991d3a18ad2">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_aaee255a-8a94-4596-a796-5ca90941b898"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_4f97b134-a6a2-446f-8977-ddf5eee77d93">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_577c8799-84c7-40e3-b451-a3a5870eab28"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_9b85c14e-1aa1-41dc-bd1d-d9352592b52b">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_577c8799-84c7-40e3-b451-a3a5870eab28"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_cd7a8670-d968-42a1-9481-ad521e934fcc">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_577c8799-84c7-40e3-b451-a3a5870eab28"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_12fe8953-08e8-4252-8584-cc94f2911dee">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_ce7dfc3a-dd0a-426e-93d8-9cc56007d53c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_961dc471-2c59-404a-9bbf-e0abd6ae9511">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_ce7dfc3a-dd0a-426e-93d8-9cc56007d53c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_3078f088-f7d3-467a-a5d5-8e7cd303363e">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_ce7dfc3a-dd0a-426e-93d8-9cc56007d53c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_dfa9f405-1dda-4b69-9dc1-1f7313347026">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_6a2036e3-c3ce-49f6-b13c-94c58b82ecae"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_c4948fc2-68f2-47c7-bbcc-f92f8c2126b1">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_6a2036e3-c3ce-49f6-b13c-94c58b82ecae"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_5b940c9f-9274-4a40-87bf-2fdad7ad5da9">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_6a2036e3-c3ce-49f6-b13c-94c58b82ecae"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_ba36b223-f065-47e5-9c91-1606ae769f39">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_84cd9bb8-eba5-4965-ae27-214e317084f4"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_1b6137a5-05a4-4557-ae5e-0ba7dd8f62a2">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_84cd9bb8-eba5-4965-ae27-214e317084f4"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_e80cb015-3ca0-429d-ab71-61c2e335c097">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_84cd9bb8-eba5-4965-ae27-214e317084f4"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_f9aac8a7-825d-466a-a49a-58842057cd87">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_3395dba0-dbfb-4054-b88c-73f4c934c150"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_26b6e631-0df4-46eb-9241-4c50d2e24940">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_3395dba0-dbfb-4054-b88c-73f4c934c150"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_db9255ff-156a-44b0-bfa4-9a6a6fae8833">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_3395dba0-dbfb-4054-b88c-73f4c934c150"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_343b31d3-1d58-47a5-8b5b-6ab73c3b65c7">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_f6a3e3e7-e1db-42c3-91cf-9eceb1bacb5c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_14021e4f-eaa9-4509-b498-623d5f684d5d">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_f6a3e3e7-e1db-42c3-91cf-9eceb1bacb5c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_a57dea45-078e-47f5-b13a-a7697b58f81b">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_f6a3e3e7-e1db-42c3-91cf-9eceb1bacb5c"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_47a98b40-abef-4014-b50b-1ffcff37c4d6">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_201255a1-05eb-4cac-bf1d-fa121166b5d9"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_9c065bb7-50e2-461b-95ec-c28e59089ea9">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_201255a1-05eb-4cac-bf1d-fa121166b5d9"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_0bfec8ba-1eff-410f-ad4e-8135971c5a08">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_201255a1-05eb-4cac-bf1d-fa121166b5d9"/>
+  </cim:OperationalLimitSet><cim:OperationalLimitSet rdf:ID="_022c858f-b7f9-41a2-82df-5d876b2c0b74">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_a209793e-64e3-47c8-b617-286534dc1fe8"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_aa1c407d-0d3d-4e93-b104-bf9895e1bf59">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_a209793e-64e3-47c8-b617-286534dc1fe8"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_5ab3ce05-13d7-4529-9515-209f5ef3e2da">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-1</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_a209793e-64e3-47c8-b617-286534dc1fe8"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_9a809e94-72bf-4a6e-8028-060d3885098c">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_1315ba71-4b8d-4b16-a001-f92707c5680b">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitSet rdf:ID="_b55f4e03-6a4a-4114-816c-2bc6b346cdb4">
+    <cim:IdentifiedObject.description>OperationalLimit at Port1</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>OperationalLimit at Term-2</cim:IdentifiedObject.name>
+    <cim:OperationalLimitSet.Terminal rdf:resource="#_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d"/>
+  </cim:OperationalLimitSet>
+  <cim:OperationalLimitType rdf:ID="_030600a6-301c-4f72-8b59-3173539c9e66">
+    <cim:IdentifiedObject.description>Permanent Admissible Transmission Loading</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Normal rating</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>PATL</entsoe:IdentifiedObject.shortName>
+    <entsoe:OperationalLimitType.limitType rdf:resource="http://iec.ch/TC57/CIM100-European#LimitTypeKind.patl"/>
+    <cim:OperationalLimitType.direction rdf:resource="http://iec.ch/TC57/CIM100#OperationalLimitDirectionKind.absoluteValue"/>
+  </cim:OperationalLimitType>
+  <cim:OperationalLimitType rdf:ID="_4da8d7ef-d185-477e-9ebf-1486773d94e9">
+    <cim:IdentifiedObject.description>Temporarily Admissible Transmission Loading</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Contingency rating in VeraGrid</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>TATL</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimitType.acceptableDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#float">900</cim:OperationalLimitType.acceptableDuration>
+    <entsoe:OperationalLimitType.limitType rdf:resource="http://iec.ch/TC57/CIM100-European#LimitTypeKind.tatl"/>
+    <cim:OperationalLimitType.direction rdf:resource="http://iec.ch/TC57/CIM100#OperationalLimitDirectionKind.absoluteValue"/>
+  </cim:OperationalLimitType>
+  <cim:OperationalLimitType rdf:ID="_69a800ca-f09c-45a4-8b43-a4c8f82f8037">
+    <cim:IdentifiedObject.description>Temporarily Admissible Transmission Loading</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.name>Protection rating in VeraGrid</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>TATL</entsoe:IdentifiedObject.shortName>
+    <cim:OperationalLimitType.acceptableDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#float">60</cim:OperationalLimitType.acceptableDuration>
+    <entsoe:OperationalLimitType.limitType rdf:resource="http://iec.ch/TC57/CIM100-European#LimitTypeKind.tatl"/>
+    <cim:OperationalLimitType.direction rdf:resource="http://iec.ch/TC57/CIM100#OperationalLimitDirectionKind.absoluteValue"/>
+  </cim:OperationalLimitType>
+  <cim:ACLineSegment rdf:ID="_e858308c-f9c4-415e-831f-51827a35ec47">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1524</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09144</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.15239999999999998</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6095999999999999</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09144</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_8fe2977b-343f-4f28-b2cf-46dcef4828ef">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09144</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.24383999999999997</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.30479999999999996</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.778476331360946e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.73056e-21</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.7305600000000004e-06</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.07619999999999999</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.889238165680473e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.6528e-22</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.652800000000002e-07</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:ACLineSegment rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>Line</cim:IdentifiedObject.name>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:Conductor.length rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.07619999999999999</cim:Conductor.length>
+    <cim:ACLineSegment.bch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.889238165680473e-20</cim:ACLineSegment.bch>
+    <cim:ACLineSegment.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.6528e-22</cim:ACLineSegment.r>
+    <cim:ACLineSegment.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">8.652800000000002e-07</cim:ACLineSegment.x>
+    <cim:ACLineSegment.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.r0><cim:ACLineSegment.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.x0><cim:ACLineSegment.b0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.b0ch><cim:ACLineSegment.g0ch rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:ACLineSegment.g0ch><cim:ACLineSegment.shortCircuitEndTemperature rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</cim:ACLineSegment.shortCircuitEndTemperature></cim:ACLineSegment>
+  <cim:PowerTransformer rdf:ID="_40149186-15dc-4531-86af-f151335b060f">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>XFM-1</cim:IdentifiedObject.name>
+    <cim:Equipment.aggregate rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</cim:Equipment.aggregate>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_fe747e73-5a4e-4651-b132-ec16ab05561e"/>
+  <cim:PowerTransformer.isPartOfGeneratorUnit rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</cim:PowerTransformer.isPartOfGeneratorUnit></cim:PowerTransformer>
+<cim:PowerTransformerEnd rdf:ID="_ce753d01-deb8-4bbc-8cd4-9cfdbc1ef998">
+  <cim:IdentifiedObject.name>Winding 1 - XFM-1</cim:IdentifiedObject.name>
+  <cim:TransformerEnd.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+  <cim:TransformerEnd.Terminal rdf:resource="#_a209793e-64e3-47c8-b617-286534dc1fe8"/>
+  <cim:TransformerEnd.endNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:TransformerEnd.endNumber>
+  <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_40149186-15dc-4531-86af-f151335b060f"/>
+
+  <!-- ADD THIS -->
+  <cim:PowerTransformerEnd.connectionKind rdf:resource="http://iec.ch/TC57/CIM100#WindingConnection.Yn"/>
+
+  <cim:PowerTransformerEnd.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.4446190828402364e-24</cim:PowerTransformerEnd.b>
+  <cim:PowerTransformerEnd.ratedS rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.5</cim:PowerTransformerEnd.ratedS>
+  <cim:PowerTransformerEnd.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.4446190828402364e-24</cim:PowerTransformerEnd.g>
+  <cim:PowerTransformerEnd.ratedU rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20</cim:PowerTransformerEnd.ratedU>
+  <cim:PowerTransformerEnd.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.38072320000000004</cim:PowerTransformerEnd.r>
+  <cim:PowerTransformerEnd.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6922240000000001</cim:PowerTransformerEnd.x>
+<cim:PowerTransformerEnd.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.r0><cim:PowerTransformerEnd.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.x0><cim:PowerTransformerEnd.b0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.b0><cim:PowerTransformerEnd.g0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.g0><cim:PowerTransformerEnd.phaseAngleClock rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</cim:PowerTransformerEnd.phaseAngleClock><cim:TransformerEnd.grounded rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</cim:TransformerEnd.grounded></cim:PowerTransformerEnd>
+
+<cim:PowerTransformerEnd rdf:ID="_8ebb8c37-3771-4c57-9f47-fe2009b0306e">
+  <cim:IdentifiedObject.name>Winding 2 - XFM-1</cim:IdentifiedObject.name>
+  <cim:TransformerEnd.BaseVoltage rdf:resource="#_48819a0f-0dc4-42a2-aca2-01c2ffb903f2"/>
+  <cim:TransformerEnd.Terminal rdf:resource="#_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d"/>
+  <cim:TransformerEnd.endNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:TransformerEnd.endNumber>
+  <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_40149186-15dc-4531-86af-f151335b060f"/>
+
+  <!-- ADD THIS -->
+  <cim:PowerTransformerEnd.connectionKind rdf:resource="http://iec.ch/TC57/CIM100#WindingConnection.Yn"/>
+
+  <cim:PowerTransformerEnd.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.b>
+  <cim:PowerTransformerEnd.ratedS rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.5</cim:PowerTransformerEnd.ratedS>
+  <cim:PowerTransformerEnd.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.g>
+  <cim:PowerTransformerEnd.ratedU rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4</cim:PowerTransformerEnd.ratedU>
+  <cim:PowerTransformerEnd.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.r>
+  <cim:PowerTransformerEnd.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.x>
+<cim:PowerTransformerEnd.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.r0><cim:PowerTransformerEnd.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.x0><cim:PowerTransformerEnd.b0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.b0><cim:PowerTransformerEnd.g0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:PowerTransformerEnd.g0><cim:PowerTransformerEnd.phaseAngleClock rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</cim:PowerTransformerEnd.phaseAngleClock><cim:TransformerEnd.grounded rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</cim:TransformerEnd.grounded></cim:PowerTransformerEnd>
+
+  <cim:RatioTapChanger rdf:ID="_8f67cb66-8423-4550-bdf7-11f4ff5362bb">
+    <cim:IdentifiedObject.name>_tc_XFM-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>_tc_XFM-1</entsoe:IdentifiedObject.shortName>
+    <cim:TapChanger.highStep rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</cim:TapChanger.highStep>
+    <cim:TapChanger.lowStep rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</cim:TapChanger.lowStep>
+    <cim:TapChanger.ltcFlag rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</cim:TapChanger.ltcFlag>
+    <cim:TapChanger.neutralStep rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:TapChanger.neutralStep>
+    <cim:TapChanger.neutralU rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20</cim:TapChanger.neutralU>
+    <cim:TapChanger.normalStep rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:TapChanger.normalStep>
+    <cim:TapChanger.TapChangerControl rdf:resource="#_66e200fa-0c95-4457-a624-ebfae5e54952"/>
+    <cim:RatioTapChanger.tculControlMode rdf:resource="http://iec.ch/TC57/CIM100#TransformerControlMode.volt"/>
+    <cim:RatioTapChanger.stepVoltageIncrement rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.0</cim:RatioTapChanger.stepVoltageIncrement>
+    <cim:RatioTapChanger.TransformerEnd rdf:resource="#_ce753d01-deb8-4bbc-8cd4-9cfdbc1ef998"/>
+  </cim:RatioTapChanger>
+  <cim:TapChangerControl rdf:ID="_66e200fa-0c95-4457-a624-ebfae5e54952">
+    <cim:IdentifiedObject.name>_tcc_XFM-1</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>_tcc_XFM-1</entsoe:IdentifiedObject.shortName>
+    <cim:RegulatingControl.Terminal rdf:resource="#_a209793e-64e3-47c8-b617-286534dc1fe8"/>
+    <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/CIM100#RegulatingControlModeKind.voltage"/>
+  </cim:TapChangerControl>
+  <cim:EnergyConsumer rdf:ID="_23e7c827-7ff1-4e51-8e66-6671cb0c442f">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B634MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_de396b39-0048-4a5f-ab64-830b7a6dc3c1"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_48819a0f-0dc4-42a2-aca2-01c2ffb903f2"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_12b52b6a-8f55-4ca2-9338-09f0f3301f2c">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B645MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_a2ac78d4-6599-489e-ae73-cce79d6b6cb7"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_4d4c4b4c-a677-4a97-88b1-c8cc58bc559b">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B646MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_a2ac78d4-6599-489e-ae73-cce79d6b6cb7"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_1f898cef-c6f4-4fae-877a-4ad8a6b62252">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B652MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_b8c1c6b8-77c5-45c2-9a27-893fb935d2e8"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_248f9ed7-9698-493b-b4eb-82ae6de5b68b">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B671MMXU4</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_be4a2d52-f36f-4e8d-aa36-c4501818c9d9"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_f20d697c-ac64-48de-895c-d21daddb9bf5">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B611MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_d51b4407-6f79-4d91-bdc0-ab3eb18bd241"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_72572a66-f4d3-4b33-9732-5fbbfc9fce18">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B632MMXU3</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_a45d8b3c-371c-4153-a29b-aad1ed5175d0"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_46044140-6c77-477b-a545-58f263c07180">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B671MMXU2</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_be4a2d52-f36f-4e8d-aa36-c4501818c9d9"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_577f8ec1-47f1-4f12-82a0-bfcbf247da4f">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B675MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_27f6acd3-4164-4d88-abed-971f055a609f"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EnergyConsumer rdf:ID="_65697f88-de01-47b8-bf75-f45a55011d45">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B692MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_d7e0f099-d488-410a-b92b-c1744f456ce6"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    </cim:EnergyConsumer>
+  <cim:EquivalentShunt rdf:ID="_52d03e4d-c430-4f38-87a1-e8038f844205">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>shunt@675</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_27f6acd3-4164-4d88-abed-971f055a609f"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:EquivalentShunt.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentShunt.b>
+    <cim:EquivalentShunt.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentShunt.g>
+  </cim:EquivalentShunt>
+  <cim:EquivalentShunt rdf:ID="_e42caedb-d41c-421f-bc27-7582bf01c81d">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>shunt@611</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_d51b4407-6f79-4d91-bdc0-ab3eb18bd241"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:EquivalentShunt.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentShunt.b>
+    <cim:EquivalentShunt.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentShunt.g>
+  </cim:EquivalentShunt>
+  <cim:EquivalentInjection rdf:ID="_d0eec115-4f0f-4ac7-a64f-8b0aa5f6d676">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>B650MMXU1</cim:IdentifiedObject.name>
+    <cim:Equipment.EquipmentContainer rdf:resource="#_a45d8b3c-371c-4153-a29b-aad1ed5175d0"/>
+    <cim:ConductingEquipment.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:EquivalentInjection.regulationCapability rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</cim:EquivalentInjection.regulationCapability>
+  <cim:EquivalentInjection.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentInjection.r><cim:EquivalentInjection.r0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentInjection.r0><cim:EquivalentInjection.r2 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentInjection.r2><cim:EquivalentInjection.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentInjection.x><cim:EquivalentInjection.x0 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentInjection.x0><cim:EquivalentInjection.x2 rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.0</cim:EquivalentInjection.x2></cim:EquivalentInjection>
+  <cim:Terminal rdf:ID="_1a1042ec-cf64-4cbc-b6e3-bf0df86438ed">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_a8a496c5-28bf-4731-8715-9aa249e7d00f">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_26cbbe11-e4f6-4680-90ac-10c7dc8533f2"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_5a7e36a5-5c93-42e5-b998-a759ed11d5f1">
+    <cim:IdentifiedObject.name>Line - T1</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_26cbbe11-e4f6-4680-90ac-10c7dc8533f2"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:ID="_e5f8aa8c-160a-4ea0-87fd-17cb5a256353">
+    <cim:IdentifiedObject.name>Line - T2</cim:IdentifiedObject.name>
+    <cim:ACDCTerminal.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACDCTerminal.sequenceNumber>
+    <cim:Terminal.ConductingEquipment rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2"/>
+    <cim:Terminal.ConnectivityNode rdf:resource="#_c1e8061c-a4b3-4d5b-9d05-71410b91d640"/>
+    <cim:Terminal.phases rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.ABC"/>
+  </cim:Terminal>
+  </rdf:RDF>

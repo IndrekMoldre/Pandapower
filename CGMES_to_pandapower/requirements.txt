@@ -1,0 +1,4 @@
+cimpy>=1.1.0
+lxml>=5.4.0
+numpy>=2.2.0
+pandapower>=2.14.0

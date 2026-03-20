@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pandapower as pp; net = pp.create_empty_network\\(\\); print\\(''Bus columns:'', net.bus.columns.tolist\\(\\)\\); print\\(''\\\\nLine columns:'', net.line.columns.tolist\\(\\)\\); print\\(''\\\\nLoad columns:'', net.load.columns.tolist\\(\\)\\); print\\(''\\\\nGen columns:'', net.gen.columns.tolist\\(\\)\\)\")",
+      "WebFetch(domain:pandapower.readthedocs.io)",
+      "Bash(python -c \"from pandapower.converter.cim import from_cim; help\\(from_cim\\)\")",
+      "Bash(python -c \"from pandapower.converter.cim import from_cim; import inspect; print\\(inspect.getsource\\(from_cim.from_cim\\)\\)\")",
+      "Bash(git submodule add https://github.com/microgrids-rg-taltech/cgmes_parser.git cgmes)",
+      "Bash(python -m pytest tests/test_cgmes.py -v)",
+      "Bash(python -m pytest tests/test_convert.py -v)",
+      "Bash(python -c \"from pandapower.converter.cim import from_cim; print\\(type\\(from_cim\\)\\); print\\(from_cim\\)\")",
+      "Bash(python -c \"import pandapower.converter.cim as cim; print\\([x for x in dir\\(cim\\) if ''cim'' in x.lower\\(\\) or ''convert'' in x.lower\\(\\)]\\)\")",
+      "Bash(python -c \"from pandapower.converter.cim.cim2pp.from_cim import from_cim; print\\(type\\(from_cim\\)\\); import inspect; print\\(inspect.signature\\(from_cim\\)\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python -m pytest tests/test_convert.py -v --tb=short)",
+      "Bash(python -m pytest tests/test_convert.py::test_conversion_succeeds -v --tb=long)",
+      "Bash(python -m pytest tests/test_convert.py::test_power_flow_converges -v --tb=long)",
+      "Bash(python -c \"import pandapower; import os; print\\(os.path.dirname\\(pandapower.__file__\\)\\)\")",
+      "Bash(python -m pytest tests/test_convert.py::test_transformer_updated -v --tb=short)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python -m pytest tests/ -q)",
+      "Bash(python -m pytest tests/test_convert.py::test_power_flow_with_populated_loads -v)",
+      "Bash(python -m pytest tests/test_convert.py::test_power_flow_with_populated_loads -v -s)",
+      "Bash(python -W ignore -c \":*)",
+      "Bash(timeout 30 python - 2)",
+      "Bash(1:*)",
+      "Bash(timeout 30 python -W ignore -c \":*)"
+    ]
+  }
+}

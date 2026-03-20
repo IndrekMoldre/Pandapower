@@ -1,0 +1,694 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:cim="http://iec.ch/TC57/CIM100#" xmlns:entsoe="http://iec.ch/TC57/CIM100-European#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><md:FullModel rdf:about="urn:uuid:eaf58b7f-94dc-44e8-a008-770d623439d8"><md:Model.description rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phase-modeling extension (ACLineSegmentPhase / PerLengthPhaseImpedance / PhaseImpedanceData) for model urn:uuid:7c95e09d-f54f-4b17-9025-acc39df3eb5d</md:Model.description><md:Model.scenarioTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-01T19:30:00Z</md:Model.scenarioTime><md:Model.created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-02-24T11:16:15Z</md:Model.created><md:Model.version rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</md:Model.version><md:Model.profile rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ree.es/CIM/EquipmentPhaseExtension/1/0</md:Model.profile><md:Model.dependentOn rdf:resource="urn:uuid:7c95e09d-f54f-4b17-9025-acc39df3eb5d"/><md:Model.modelingAuthoritySet rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ree.es/OperationalPlanning</md:Model.modelingAuthoritySet></md:FullModel><cim:PerLengthPhaseImpedance rdf:ID="PLI_L632_645">
+    <cim:IdentifiedObject.name>L632_645 per-phase Z/Y</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:ACLineSegmentPhase rdf:ID="L632_645_B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_e858308c-f9c4-415e-831f-51827a35ec47"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-L632_645</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="L632_645_C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_e858308c-f9c4-415e-831f-51827a35ec47"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-L632_645</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PhaseImpedanceData rdf:ID="PLI_L45_r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.82605292</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.83705121</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.92647918e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#PLI_L632_645"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-PLI_L45_</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="PLI_L45_r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.12837561</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.28527222</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-5.59173326e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#PLI_L632_645"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-PLI_L45_</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="PLI_L45_r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.12837561</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.28527222</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-5.59173326e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#PLI_L632_645"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-PLI_L45_</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="PLI_L45_r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.82257323</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.84314067</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.89920091e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#PLI_L632_645"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-PLI_L45_</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PerLengthPhaseImpedance rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-pli">
+    <cim:IdentifiedObject.name>PLI 8266e7ba-0686-477d-978e-23f7e94928d7</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8260529161</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8370512135</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.926479178e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_8266e7b</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1283756074</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2852722234</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-5.591733257e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_8266e7b</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1283756074</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2852722234</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-5.591733257e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_8266e7b</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8225732288</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8431406664</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.899200915e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_8266e7b</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-ph-B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_8266e7b</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_8266e7ba-0686-477d-978e-23f7e94928d7-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_8266e7b</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli">
+    <cim:IdentifiedObject.name>PLI 03896909-bacc-4832-b940-4a7c970b441a</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4676451216</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.7340897511</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.541203226e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09817689239</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2632134912</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-6.721388892e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r1c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09693414692</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.311742702</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-1.050430611e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09817689239</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2632134912</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-6.721388892e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4644761206</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.7445909503</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.218400089e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r2c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09538071508</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2391663663</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-4.093603589e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r3c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09693414692</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.311742702</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-1.050430611e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r3c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09538071508</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2391663663</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-4.093603589e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-pli-r3c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.462052767</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.7526066586</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.370698547e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0389690</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_0389690</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-ph-B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_0389690</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_03896909-bacc-4832-b940-4a7c970b441a-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_0389690</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli">
+    <cim:IdentifiedObject.name>PLI d08ebadb-8c9d-4840-ad5d-d17dc2d0e179</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2153056532</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6324953086</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.914523966e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09693414692</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.311742702</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-1.240135708e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r1c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09817689239</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2632134912</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-7.826189618e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09693414692</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.311742702</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-1.240135708e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2097132986</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6510743535</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.703195099e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r2c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09538071508</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2391663663</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-4.608721588e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r3c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09817689239</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2632134912</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-7.826189618e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r3c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09538071508</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2391663663</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-4.608721588e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli-r3c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2121366523</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6429965079</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.503672313e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_d08ebad</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_d08ebad</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-ph-B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_d08ebad</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_d08ebad</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli">
+    <cim:IdentifiedObject.name>PLI ea13b960-ae1d-4670-a0e7-2e73925c5ddb</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8225732288</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8431406664</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.899200915e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_ea13b96</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1283756074</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2852722234</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-5.591733257e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_ea13b96</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1283756074</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2852722234</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-5.591733257e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_ea13b96</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8260529161</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8370512135</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.926479178e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_ea13b96</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_ea13b96</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_ea13b96</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_8fe2977b-343f-4f28-b2cf-46dcef4828ef-pli">
+    <cim:IdentifiedObject.name>PLI 8fe2977b-343f-4f28-b2cf-46dcef4828ef</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_8fe2977b-343f-4f28-b2cf-46dcef4828ef-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8259286416</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8372997626</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.808169809e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_8fe2977b-343f-4f28-b2cf-46dcef4828ef-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_8fe2977</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_8fe2977b-343f-4f28-b2cf-46dcef4828ef-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_8fe2977b-343f-4f28-b2cf-46dcef4828ef"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_8fe2977</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb-pli">
+    <cim:IdentifiedObject.name>PLI 0585ce5a-5fc3-462d-83fc-fb3d44c5adcb</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.834192899</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.3183913903</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.529670548e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_0585ce5</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_0585ce5</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli">
+    <cim:IdentifiedObject.name>PLI f4525151-9858-454b-9ed1-5c2d1f472bc9</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2153056532</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6324953086</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.914523966e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09693414692</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.311742702</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-1.240135708e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r1c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09817689239</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2632134912</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-7.826189618e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09693414692</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.311742702</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-1.240135708e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2097132986</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6510743535</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.703195099e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r2c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09538071508</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2391663663</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-4.608721588e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r3c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09817689239</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2632134912</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-7.826189618e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r3c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.09538071508</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2391663663</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-4.608721588e-07</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli-r3c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2121366523</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6429965079</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.503672313e-06</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_f452515</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_f452515</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-ph-B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_f452515</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_f4525151-9858-454b-9ed1-5c2d1f472bc9-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_f452515</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli">
+    <cim:IdentifiedObject.name>PLI 3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4959797184</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2773186524</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.020461804e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r1c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1770290927</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-0.008885630134</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4903252265</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2510967229</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.020461804e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r2c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r3c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1770290927</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-0.008885630134</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r3c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli-r3c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4959797184</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2773186524</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.020461804e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_3d0ed25</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_3d0ed25</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-ph-B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_3d0ed25</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_3d0ed25</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:PerLengthPhaseImpedance rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli">
+    <cim:IdentifiedObject.name>PLI 2b54b8dd-5a33-4921-bf68-5364a3d968d2</cim:IdentifiedObject.name>
+  <cim:PerLengthPhaseImpedance.conductorCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PerLengthPhaseImpedance.conductorCount></cim:PerLengthPhaseImpedance>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r1c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4959797184</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2773186524</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.020461804e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r1c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r1c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1770290927</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-0.008885630134</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r2c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r2c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4903252265</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2510967229</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.020461804e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r2c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r3c1">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1770290927</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">-0.008885630134</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r3c2">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.1983421775</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.02038102576</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:PhaseImpedanceData rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli-r3c3">
+    <cim:PhaseImpedanceData.row rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.row>
+    <cim:PhaseImpedanceData.column rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:PhaseImpedanceData.column>
+    <cim:PhaseImpedanceData.r rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.4959797184</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.2773186524</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b rdf:datatype="http://www.w3.org/2001/XMLSchema#float">6.020461804e-05</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.g rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0</cim:PhaseImpedanceData.g>
+    <cim:PhaseImpedanceData.PerLengthPhaseImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  <cim:IdentifiedObject.name>PhaseImpedanceData-_2b54b8d</cim:IdentifiedObject.name></cim:PhaseImpedanceData>
+  <cim:ACLineSegmentPhase rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-ph-A">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.A"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_2b54b8d</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-ph-B">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.B"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_2b54b8d</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:ID="_2b54b8dd-5a33-4921-bf68-5364a3d968d2-ph-C">
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#PhaseCode.C"/>
+    <cim:ACLineSegmentPhase.sequenceNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2"/>
+  <cim:IdentifiedObject.name>ACLineSegmentPhase-_2b54b8d</cim:IdentifiedObject.name></cim:ACLineSegmentPhase>
+<cim:ACLineSegment rdf:about="#_e858308c-f9c4-415e-831f-51827a35ec47"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#PLI_L632_645"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_8266e7ba-0686-477d-978e-23f7e94928d7"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_8266e7ba-0686-477d-978e-23f7e94928d7-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_03896909-bacc-4832-b940-4a7c970b441a"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_03896909-bacc-4832-b940-4a7c970b441a-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_d08ebadb-8c9d-4840-ad5d-d17dc2d0e179-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_ea13b960-ae1d-4670-a0e7-2e73925c5ddb-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_8fe2977b-343f-4f28-b2cf-46dcef4828ef"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_8fe2977b-343f-4f28-b2cf-46dcef4828ef-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_0585ce5a-5fc3-462d-83fc-fb3d44c5adcb-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_f4525151-9858-454b-9ed1-5c2d1f472bc9"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_f4525151-9858-454b-9ed1-5c2d1f472bc9-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_3d0ed25e-56f2-4077-86a6-c9cde9cd4b9b-pli"/>
+  </cim:ACLineSegment><cim:ACLineSegment rdf:about="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2"><cim:ACLineSegment.PerLengthImpedance rdf:resource="#_2b54b8dd-5a33-4921-bf68-5364a3d968d2-pli"/>
+  </cim:ACLineSegment><cim:EnergyConsumer rdf:about="#_23e7c827-7ff1-4e51-8e66-6671cb0c442f"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_12b52b6a-8f55-4ca2-9338-09f0f3301f2c"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_4d4c4b4c-a677-4a97-88b1-c8cc58bc559b"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.D"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_1f898cef-c6f4-4fae-877a-4ad8a6b62252"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_248f9ed7-9698-493b-b4eb-82ae6de5b68b"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.D"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_f20d697c-ac64-48de-895c-d21daddb9bf5"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_72572a66-f4d3-4b33-9732-5fbbfc9fce18"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_46044140-6c77-477b-a545-58f263c07180"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_577f8ec1-47f1-4f12-82a0-bfcbf247da4f"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer><cim:EnergyConsumer rdf:about="#_65697f88-de01-47b8-bf75-f45a55011d45"><cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Yn"/>
+  </cim:EnergyConsumer></rdf:RDF>

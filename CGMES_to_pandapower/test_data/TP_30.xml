@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:cim="http://iec.ch/TC57/CIM100#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#" xmlns:entsoe="http://iec.ch/TC57/CIM100-European#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <md:FullModel rdf:about="urn:uuid:af1138e6-8c61-4e46-aa85-0dc54d61b481">
+    <md:Model.description>Test description.</md:Model.description>
+    <md:Model.scenarioTime>2024-01-01T19:30:00Z</md:Model.scenarioTime>
+    <md:Model.created>2025-10-27T14:14:02.114562Z</md:Model.created>
+    <md:Model.version>001</md:Model.version>
+    <md:Model.profile>http://iec.ch/TC57/ns/CIM/Topology-EU/3.0</md:Model.profile>
+    <md:Model.modelingAuthoritySet>http://www.ree.es/OperationalPlanning</md:Model.modelingAuthoritySet>
+    <md:Model.DependentOn rdf:resource="urn:uuid:7c95e09d-f54f-4b17-9025-acc39df3eb5d"/>
+  </md:FullModel>
+  <cim:ConnectivityNode rdf:about="#_81bddb1c-c902-43b6-aab7-0210fd15a657">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_b854dbfb-596c-4be1-b60b-af24981edbb3"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_f2e9cdde-c4db-43a5-ac51-76e6b1d92ff3">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_586ed94f-206b-40b2-bb0a-3c09039219a0"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_d298a1e9-34f1-42d8-81b8-25840f083c4f">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_6defeafc-3286-4a07-bc84-677755f15748"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_61ffd9dd-1f3c-4bb7-92ab-ae6c6629705d">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_d2fda625-8a61-4c8f-b9fb-9da38b9cc5d8"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_19c8ba48-1c23-4651-97d7-99056a589c95">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_75693ce2-3bc1-4f6f-9f76-e92c3846b302"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_00f5a1ab-4c4e-4cfb-83d7-f627270ef670">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_cc640804-240e-4193-8c1b-158c8529be7d"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_e66f3b7b-76f0-4a36-9267-9fcfa3d2f957">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_c1e8061c-a4b3-4d5b-9d05-71410b91d640">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_48e620f5-1d0e-4e25-9d71-9ebd0f0b798d"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_827cf055-b49a-4e72-bb0b-d54e0d0a5e5d">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_c5ca511a-5af8-4895-8a99-351438173dcf"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_054465e9-5c3e-46b9-bf77-a24c32c4f01e">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_c13a6ec6-4190-42de-9641-f14da3290088"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_9e55a64b-757f-42fd-b71b-c3256b55c55d">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_d76492c8-68a1-4ded-9a75-d65ea6c76083"/>
+  </cim:ConnectivityNode>
+  <cim:ConnectivityNode rdf:about="#_26cbbe11-e4f6-4680-90ac-10c7dc8533f2">
+    <cim:ConnectivityNode.TopologicalNode rdf:resource="#_e29f4fc0-886a-40d4-a49d-5cb97be60200"/>
+  </cim:ConnectivityNode>
+  <cim:Terminal rdf:about="#_c07ad260-1526-476c-aec7-283611357582">
+    <cim:Terminal.TopologicalNode rdf:resource="#_6defeafc-3286-4a07-bc84-677755f15748"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0349d353-22ed-4d90-a98c-00c7fa46bd60">
+    <cim:Terminal.TopologicalNode rdf:resource="#_d2fda625-8a61-4c8f-b9fb-9da38b9cc5d8"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_d63d3444-75c8-4888-83ab-c79ab0c5957a">
+    <cim:Terminal.TopologicalNode rdf:resource="#_75693ce2-3bc1-4f6f-9f76-e92c3846b302"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0c5b04e6-c180-443d-ae27-de3b8d0cc389">
+    <cim:Terminal.TopologicalNode rdf:resource="#_cc640804-240e-4193-8c1b-158c8529be7d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_aecdb28f-2a63-434b-9528-46107a9c7447">
+    <cim:Terminal.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_006c9170-ee16-4a15-8029-821e2e06beb5">
+    <cim:Terminal.TopologicalNode rdf:resource="#_c5ca511a-5af8-4895-8a99-351438173dcf"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0475a91d-84bd-42cf-935a-2067446afefd">
+    <cim:Terminal.TopologicalNode rdf:resource="#_b854dbfb-596c-4be1-b60b-af24981edbb3"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_6f2d6d81-a240-4dec-85c9-7b02919cc863">
+    <cim:Terminal.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_2bd7fdfb-4fac-4ada-bb86-47808ecfe887">
+    <cim:Terminal.TopologicalNode rdf:resource="#_48e620f5-1d0e-4e25-9d71-9ebd0f0b798d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_7576e090-5c5f-4095-95f7-17d3ab2533b7">
+    <cim:Terminal.TopologicalNode rdf:resource="#_b854dbfb-596c-4be1-b60b-af24981edbb3"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_d1df69b3-a56b-46d4-927f-7f2b883bb9a2">
+    <cim:Terminal.TopologicalNode rdf:resource="#_d2fda625-8a61-4c8f-b9fb-9da38b9cc5d8"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_c47b6346-c3bb-41df-b223-0b0001b29f9a">
+    <cim:Terminal.TopologicalNode rdf:resource="#_d2fda625-8a61-4c8f-b9fb-9da38b9cc5d8"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_ff8daec9-2486-49dd-8c53-8d7405730bec">
+    <cim:Terminal.TopologicalNode rdf:resource="#_75693ce2-3bc1-4f6f-9f76-e92c3846b302"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0a116291-4687-48de-a2eb-820e98055c9a">
+    <cim:Terminal.TopologicalNode rdf:resource="#_b854dbfb-596c-4be1-b60b-af24981edbb3"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_12912f39-11af-42a5-8504-5f7aa18a3934">
+    <cim:Terminal.TopologicalNode rdf:resource="#_586ed94f-206b-40b2-bb0a-3c09039219a0"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_da95550b-8570-4946-a703-34c9b1507405">
+    <cim:Terminal.TopologicalNode rdf:resource="#_b854dbfb-596c-4be1-b60b-af24981edbb3"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_6493c49a-f137-4a3b-9c3a-a32576f6fe6c">
+    <cim:Terminal.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_aaee255a-8a94-4596-a796-5ca90941b898">
+    <cim:Terminal.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_577c8799-84c7-40e3-b451-a3a5870eab28">
+    <cim:Terminal.TopologicalNode rdf:resource="#_d76492c8-68a1-4ded-9a75-d65ea6c76083"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_ce7dfc3a-dd0a-426e-93d8-9cc56007d53c">
+    <cim:Terminal.TopologicalNode rdf:resource="#_d76492c8-68a1-4ded-9a75-d65ea6c76083"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_6a2036e3-c3ce-49f6-b13c-94c58b82ecae">
+    <cim:Terminal.TopologicalNode rdf:resource="#_c5ca511a-5af8-4895-8a99-351438173dcf"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_84cd9bb8-eba5-4965-ae27-214e317084f4">
+    <cim:Terminal.TopologicalNode rdf:resource="#_d76492c8-68a1-4ded-9a75-d65ea6c76083"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_3395dba0-dbfb-4054-b88c-73f4c934c150">
+    <cim:Terminal.TopologicalNode rdf:resource="#_cc640804-240e-4193-8c1b-158c8529be7d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f6a3e3e7-e1db-42c3-91cf-9eceb1bacb5c">
+    <cim:Terminal.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_201255a1-05eb-4cac-bf1d-fa121166b5d9">
+    <cim:Terminal.TopologicalNode rdf:resource="#_c13a6ec6-4190-42de-9641-f14da3290088"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_a209793e-64e3-47c8-b617-286534dc1fe8">
+    <cim:Terminal.TopologicalNode rdf:resource="#_586ed94f-206b-40b2-bb0a-3c09039219a0"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d">
+    <cim:Terminal.TopologicalNode rdf:resource="#_6defeafc-3286-4a07-bc84-677755f15748"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_39ed5c8d-e09d-439a-8e63-3cddb321fd37">
+    <cim:Terminal.TopologicalNode rdf:resource="#_48e620f5-1d0e-4e25-9d71-9ebd0f0b798d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_cf7405b6-2cdc-42ee-98fc-027ac26219f7">
+    <cim:Terminal.TopologicalNode rdf:resource="#_c5ca511a-5af8-4895-8a99-351438173dcf"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f222df95-52f4-4d8c-ad3b-e877c43b0de2">
+    <cim:Terminal.TopologicalNode rdf:resource="#_b854dbfb-596c-4be1-b60b-af24981edbb3"/>
+  </cim:Terminal>
+  <cim:TopologicalNode rdf:ID="_b854dbfb-596c-4be1-b60b-af24981edbb3">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>632</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>632</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_a45d8b3c-371c-4153-a29b-aad1ed5175d0"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_586ed94f-206b-40b2-bb0a-3c09039219a0">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>633</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>633</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_a0dfb606-2ee4-49d6-bf24-a3ca700b8fe6"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_6defeafc-3286-4a07-bc84-677755f15748">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>634</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>634</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_48819a0f-0dc4-42a2-aca2-01c2ffb903f2"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_de396b39-0048-4a5f-ab64-830b7a6dc3c1"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_d2fda625-8a61-4c8f-b9fb-9da38b9cc5d8">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>645</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>645</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_a2ac78d4-6599-489e-ae73-cce79d6b6cb7"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_75693ce2-3bc1-4f6f-9f76-e92c3846b302">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>646</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>646</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_a2ac78d4-6599-489e-ae73-cce79d6b6cb7"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_cc640804-240e-4193-8c1b-158c8529be7d">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>652</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>652</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_b8c1c6b8-77c5-45c2-9a27-893fb935d2e8"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>671</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>671</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_be4a2d52-f36f-4e8d-aa36-c4501818c9d9"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_48e620f5-1d0e-4e25-9d71-9ebd0f0b798d">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>675</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>675</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_27f6acd3-4164-4d88-abed-971f055a609f"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_c5ca511a-5af8-4895-8a99-351438173dcf">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>611</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>611</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_d51b4407-6f79-4d91-bdc0-ab3eb18bd241"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_c13a6ec6-4190-42de-9641-f14da3290088">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>680</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>680</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_3cb0812d-6110-4bdd-8749-884a728b4683"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_d76492c8-68a1-4ded-9a75-d65ea6c76083">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>684</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>684</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_6bb0ea5f-ee1b-4250-95ea-2b8cbd302d74"/>
+  </cim:TopologicalNode>
+  <cim:TopologicalNode rdf:ID="_e29f4fc0-886a-40d4-a49d-5cb97be60200">
+    <cim:IdentifiedObject.description/>
+    <cim:IdentifiedObject.name>692</cim:IdentifiedObject.name>
+    <entsoe:IdentifiedObject.shortName>692</entsoe:IdentifiedObject.shortName>
+    <cim:TopologicalNode.BaseVoltage rdf:resource="#_071300a8-bac0-4dce-9c9c-5d2a1fbdabd5"/>
+    <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_d7e0f099-d488-410a-b92b-c1744f456ce6"/>
+  </cim:TopologicalNode>
+  <cim:Terminal rdf:about="#_1a1042ec-cf64-4cbc-b6e3-bf0df86438ed">
+    <cim:Terminal.TopologicalNode rdf:resource="#_36cbe19e-dbbb-43e6-82c0-d0aa0527b5ef"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_a8a496c5-28bf-4731-8715-9aa249e7d00f">
+    <cim:Terminal.TopologicalNode rdf:resource="#_e29f4fc0-886a-40d4-a49d-5cb97be60200"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_5a7e36a5-5c93-42e5-b998-a759ed11d5f1">
+    <cim:Terminal.TopologicalNode rdf:resource="#_e29f4fc0-886a-40d4-a49d-5cb97be60200"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_e5f8aa8c-160a-4ea0-87fd-17cb5a256353">
+    <cim:Terminal.TopologicalNode rdf:resource="#_48e620f5-1d0e-4e25-9d71-9ebd0f0b798d"/>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f404d42a-dd3c-488b-991a-5fe44d2e2507">
+    <cim:Terminal.TopologicalNode rdf:resource="#_e29f4fc0-886a-40d4-a49d-5cb97be60200"/>
+  </cim:Terminal>
+</rdf:RDF>

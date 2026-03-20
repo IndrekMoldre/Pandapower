@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#" xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <md:FullModel rdf:about="urn:uuid:13584273-7c1b-4d46-b55d-ae514b6aa717">
+    <md:Model.description>Test description.</md:Model.description>
+    <md:Model.scenarioTime>2024-01-01T19:30:00Z</md:Model.scenarioTime>
+    <md:Model.created>2025-10-27T14:14:02.114562Z</md:Model.created>
+    <md:Model.version>001</md:Model.version>
+    <md:Model.profile>http://entsoe.eu/CIM/SteadyStateHypothesis/1/1</md:Model.profile>
+    <md:Model.modelingAuthoritySet>http://www.ree.es/OperationalPlanning</md:Model.modelingAuthoritySet>
+    <md:Model.DependentOn rdf:resource="urn:uuid:7c95e09d-f54f-4b17-9025-acc39df3eb5d"/>
+  </md:FullModel>
+  <cim:GeneratingUnit rdf:about="#_3c73c587-1ca1-4e78-995d-08b765826925">
+    <cim:GeneratingUnit.normalPF>1</cim:GeneratingUnit.normalPF>
+  </cim:GeneratingUnit>
+  <cim:Terminal rdf:about="#_c07ad260-1526-476c-aec7-283611357582">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0349d353-22ed-4d90-a98c-00c7fa46bd60">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_d63d3444-75c8-4888-83ab-c79ab0c5957a">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0c5b04e6-c180-443d-ae27-de3b8d0cc389">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_aecdb28f-2a63-434b-9528-46107a9c7447">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_5eb552cd-d39a-4c4e-ae72-2bd7a34e9ad3">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_006c9170-ee16-4a15-8029-821e2e06beb5">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0475a91d-84bd-42cf-935a-2067446afefd">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_6f2d6d81-a240-4dec-85c9-7b02919cc863">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_2bd7fdfb-4fac-4ada-bb86-47808ecfe887">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_7576e090-5c5f-4095-95f7-17d3ab2533b7">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_d1df69b3-a56b-46d4-927f-7f2b883bb9a2">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_c47b6346-c3bb-41df-b223-0b0001b29f9a">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_ff8daec9-2486-49dd-8c53-8d7405730bec">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0a116291-4687-48de-a2eb-820e98055c9a">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_12912f39-11af-42a5-8504-5f7aa18a3934">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_da95550b-8570-4946-a703-34c9b1507405">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_6493c49a-f137-4a3b-9c3a-a32576f6fe6c">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_aaee255a-8a94-4596-a796-5ca90941b898">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_577c8799-84c7-40e3-b451-a3a5870eab28">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_ce7dfc3a-dd0a-426e-93d8-9cc56007d53c">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_6a2036e3-c3ce-49f6-b13c-94c58b82ecae">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_84cd9bb8-eba5-4965-ae27-214e317084f4">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_3395dba0-dbfb-4054-b88c-73f4c934c150">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f6a3e3e7-e1db-42c3-91cf-9eceb1bacb5c">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_201255a1-05eb-4cac-bf1d-fa121166b5d9">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_a209793e-64e3-47c8-b617-286534dc1fe8">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_0ea28c75-a2f5-46be-b2b1-4ca401a98d7d">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_39ed5c8d-e09d-439a-8e63-3cddb321fd37">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_cf7405b6-2cdc-42ee-98fc-027ac26219f7">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f222df95-52f4-4d8c-ad3b-e877c43b0de2">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:RatioTapChanger rdf:about="#_8f67cb66-8423-4550-bdf7-11f4ff5362bb">
+    <cim:TapChanger.controlEnabled>false</cim:TapChanger.controlEnabled>
+    <cim:TapChanger.step>2</cim:TapChanger.step>
+  </cim:RatioTapChanger>
+  <cim:TapChangerControl rdf:about="#_66e200fa-0c95-4457-a624-ebfae5e54952">
+    <cim:RegulatingControl.discrete>true</cim:RegulatingControl.discrete>
+    <cim:RegulatingControl.enabled>false</cim:RegulatingControl.enabled>
+    <cim:RegulatingControl.targetDeadband>0.5</cim:RegulatingControl.targetDeadband>
+    <cim:RegulatingControl.targetValue>4.16</cim:RegulatingControl.targetValue>
+    <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+  </cim:TapChangerControl>
+  <cim:ConformLoad rdf:about="#_23e7c827-7ff1-4e51-8e66-6671cb0c442f">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_12b52b6a-8f55-4ca2-9338-09f0f3301f2c">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_4d4c4b4c-a677-4a97-88b1-c8cc58bc559b">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_1f898cef-c6f4-4fae-877a-4ad8a6b62252">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_248f9ed7-9698-493b-b4eb-82ae6de5b68b">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_f20d697c-ac64-48de-895c-d21daddb9bf5">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_72572a66-f4d3-4b33-9732-5fbbfc9fce18">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_46044140-6c77-477b-a545-58f263c07180">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:ConformLoad rdf:about="#_577f8ec1-47f1-4f12-82a0-bfcbf247da4f">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+  <cim:EquivalentInjection rdf:about="#_d0eec115-4f0f-4ac7-a64f-8b0aa5f6d676">
+    <cim:EquivalentInjection.p>0.0</cim:EquivalentInjection.p>
+    <cim:EquivalentInjection.q>0.0</cim:EquivalentInjection.q>
+  </cim:EquivalentInjection>
+  <cim:Terminal rdf:about="#_1a1042ec-cf64-4cbc-b6e3-bf0df86438ed">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_a8a496c5-28bf-4731-8715-9aa249e7d00f">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_5a7e36a5-5c93-42e5-b998-a759ed11d5f1">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_e5f8aa8c-160a-4ea0-87fd-17cb5a256353">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:Terminal rdf:about="#_f404d42a-dd3c-488b-991a-5fe44d2e2507">
+    <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+  </cim:Terminal>
+  <cim:ConformLoad rdf:about="#_65697f88-de01-47b8-bf75-f45a55011d45">
+    <cim:EnergyConsumer.p>0.0</cim:EnergyConsumer.p>
+    <cim:EnergyConsumer.q>0.0</cim:EnergyConsumer.q>
+  </cim:ConformLoad>
+</rdf:RDF>

@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  EquipmentPhaseExtensionRDFS.rdf
+  RDFS vocabulary for the CGMES 2.4.15 phase-modeling extension.
+
+  Defines three CIM16 classes that are present in the full CIM16 model
+  but excluded from the CGMES 2.4.15 EQ profile:
+
+    ACLineSegmentPhase      – one conductor of a multi-phase line segment
+    PerLengthPhaseImpedance – per-unit-length asymmetric impedance matrix
+    PhaseImpedanceData      – one element of that impedance matrix
+
+  Parent-class stubs (IdentifiedObject, PowerSystemResource, PerLengthImpedance)
+  are included so that cimgen can resolve the full inheritance chain and emit
+  the correct Python import statements.  The stubs carry no attributes; the
+  real class definitions live in cimpy's cgmes_v2_4_15 package.
+
+  Profile short name : EQ  (maps to cgmesProfile.EQ.value = 0 in cimpy 1.x)
+  Profile URI        : http://www.ree.es/CIM/EquipmentPhaseExtension/1/0
+-->
+<rdf:RDF
+    xmlns:cims="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xml:base="http://iec.ch/TC57/2013/CIM-schema-cim16">
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       Profile header  (v2.4 format – cimgen reads these three entries)
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <!-- Profile name: rdf:about must end with "Version", stereotype must be "Entsoe" -->
+  <rdf:Description rdf:about="#EquipmentPhaseExtensionVersion">
+    <rdfs:label xml:lang="en">EquipmentPhaseExtensionVersion</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Version information for the phase-modeling extension profile.</rdfs:comment>
+    <cims:stereotype>Entsoe</cims:stereotype>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- Short profile name: label must be exactly "shortName", isFixed = abbreviation -->
+  <rdf:Description rdf:about="#EquipmentPhaseExtensionVersion.shortName">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">shortName</rdfs:label>
+    <rdfs:domain rdf:resource="#EquipmentPhaseExtensionVersion"/>
+    <cims:dataType rdf:resource="#String"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <cims:isFixed rdfs:Literal="EQ"/>
+    <rdfs:comment rdf:parseType="Literal">Short name used as the profile key. Must match cimpy cgmesProfile enum.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- Profile URI: label must start with "entsoeURI", isFixed = full URI -->
+  <rdf:Description rdf:about="#EquipmentPhaseExtensionVersion.entsoeURI">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">entsoeURI</rdfs:label>
+    <rdfs:domain rdf:resource="#EquipmentPhaseExtensionVersion"/>
+    <cims:dataType rdf:resource="#String"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <cims:isFixed rdfs:Literal="http://www.ree.es/CIM/EquipmentPhaseExtension/1/0"/>
+    <rdfs:comment rdf:parseType="Literal">Extension profile URI used in md:Model.profile.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- Profile package category -->
+  <rdf:Description rdf:about="#Package_PhaseExtension">
+    <rdfs:label xml:lang="en">PhaseExtension</rdfs:label>
+    <rdf:type rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#ClassCategory"/>
+    <rdfs:comment rdf:parseType="Literal">CIM16 phase-modeling classes excluded from CGMES 2.4.15 EQ profile.</rdfs:comment>
+  </rdf:Description>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       Primitive type stubs  (referenced by cims:dataType below)
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <rdf:Description rdf:about="#Integer">
+    <rdfs:label xml:lang="en">Integer</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">An integer number.</rdfs:comment>
+    <cims:stereotype>Primitive</cims:stereotype>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="#Float">
+    <rdfs:label xml:lang="en">Float</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">A floating point number.</rdfs:comment>
+    <cims:stereotype>Primitive</cims:stereotype>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="#String">
+    <rdfs:label xml:lang="en">String</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">A character string.</rdfs:comment>
+    <cims:stereotype>Primitive</cims:stereotype>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       Class stubs required to satisfy cimgen's reference resolution.
+       None of these generate useful class files; the post-processing
+       script removes them.  Real definitions live in cimpy cgmes_v2_4_15.
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <!-- Parent class stubs – needed so cimgen emits correct subclass imports -->
+  <rdf:Description rdf:about="#IdentifiedObject">
+    <rdfs:label xml:lang="en">IdentifiedObject</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Stub: root of the CIM16 named-object hierarchy. Real definition lives in cimpy cgmes_v2_4_15.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="#PowerSystemResource">
+    <rdfs:label xml:lang="en">PowerSystemResource</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Stub: parent of ACLineSegmentPhase.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="#PerLengthImpedance">
+    <rdfs:label xml:lang="en">PerLengthImpedance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="#IdentifiedObject"/>
+    <rdfs:comment rdf:parseType="Literal">Abstract per-length impedance. Parent of PerLengthPhaseImpedance.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <cims:stereotype rdf:resource="http://langdale.com.au/2005/UML#abstract"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- Association target stubs – needed so cimgen can resolve rdfs:range -->
+  <rdf:Description rdf:about="#ACLineSegment">
+    <rdfs:label xml:lang="en">ACLineSegment</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Stub: association target for ACLineSegmentPhase.ACLineSegment and domain of ACLineSegment.PerLengthImpedance.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="#EnergyConsumer">
+    <rdfs:label xml:lang="en">EnergyConsumer</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Stub: association target for EnergyConsumerPhase.EnergyConsumer and domain of EnergyConsumer.phaseConnection.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- PhaseShuntConnectionKind – range stub for EnergyConsumer.phaseConnection -->
+  <rdf:Description rdf:about="#PhaseShuntConnectionKind">
+    <rdfs:label xml:lang="en">PhaseShuntConnectionKind</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Stub: enum range of EnergyConsumer.phaseConnection. Values: D (delta), Y (ungrounded wye), Yn (grounded wye), I (single-phase).</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumer.phaseConnection – CDPSM IEC 61968-13 extension attribute -->
+  <rdf:Description rdf:about="#EnergyConsumer.phaseConnection">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">phaseConnection</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumer"/>
+    <rdfs:range rdf:resource="#PhaseShuntConnectionKind"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Connection type of this load: D=delta, Y=ungrounded wye, Yn=grounded wye, I=single-phase.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- ACLineSegment.PerLengthImpedance – CDPSM extension, links line to per-phase impedance matrix -->
+  <rdf:Description rdf:about="#ACLineSegment.PerLengthImpedance">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">PerLengthImpedance</rdfs:label>
+    <rdfs:domain rdf:resource="#ACLineSegment"/>
+    <rdfs:range rdf:resource="#PerLengthImpedance"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <cims:AssociationUsed>Yes</cims:AssociationUsed>
+    <rdfs:comment rdf:parseType="Literal">Per-phase impedance data for this line segment (references PerLengthPhaseImpedance).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- SinglePhaseKind enum stub – used as range of ACLineSegmentPhase.phase -->
+  <rdf:Description rdf:about="#SinglePhaseKind">
+    <rdfs:label xml:lang="en">SinglePhaseKind</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">Stub enum: represents a single phase identifier (A, B, C, N, etc.).</rdfs:comment>
+    <cims:stereotype>enumeration</cims:stereotype>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="#SinglePhaseKind.A">
+    <rdfs:label xml:lang="en">A</rdfs:label>
+    <rdf:type rdf:resource="#SinglePhaseKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#SinglePhaseKind.B">
+    <rdfs:label xml:lang="en">B</rdfs:label>
+    <rdf:type rdf:resource="#SinglePhaseKind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="#SinglePhaseKind.C">
+    <rdfs:label xml:lang="en">C</rdfs:label>
+    <rdf:type rdf:resource="#SinglePhaseKind"/>
+  </rdf:Description>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       ACLineSegmentPhase
+       IEC 61970-301 §4.8  –  one conductor of a multi-phase line segment
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <rdf:Description rdf:about="#ACLineSegmentPhase">
+    <rdfs:label xml:lang="en">ACLineSegmentPhase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="#PowerSystemResource"/>
+    <rdfs:comment rdf:parseType="Literal">Represents a single conductor of an ACLineSegment for unbalanced per-phase analysis.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#concrete"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- ACLineSegmentPhase.ACLineSegment  [1..1] association -->
+  <rdf:Description rdf:about="#ACLineSegmentPhase.ACLineSegment">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">ACLineSegment</rdfs:label>
+    <rdfs:domain rdf:resource="#ACLineSegmentPhase"/>
+    <rdfs:range rdf:resource="#ACLineSegment"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1"/>
+    <cims:AssociationUsed>Yes</cims:AssociationUsed>
+    <rdfs:comment rdf:parseType="Literal">The line segment to which this conductor belongs.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- ACLineSegmentPhase.phase  [1..1] association to PhaseCode enum -->
+  <rdf:Description rdf:about="#ACLineSegmentPhase.phase">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">phase</rdfs:label>
+    <rdfs:domain rdf:resource="#ACLineSegmentPhase"/>
+    <rdfs:range rdf:resource="#SinglePhaseKind"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <rdfs:comment rdf:parseType="Literal">The phase identification of the line conductor (A, B, C, N, etc.).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- ACLineSegmentPhase.sequenceNumber  [0..1] xsd:integer -->
+  <rdf:Description rdf:about="#ACLineSegmentPhase.sequenceNumber">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">sequenceNumber</rdfs:label>
+    <rdfs:domain rdf:resource="#ACLineSegmentPhase"/>
+    <cims:dataType rdf:resource="#Integer"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Index into the impedance matrix rows/columns. 1-based.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       PerLengthPhaseImpedance
+       IEC 61970-301 §4.8  –  asymmetric per-unit-length impedance matrix
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <rdf:Description rdf:about="#PerLengthPhaseImpedance">
+    <rdfs:label xml:lang="en">PerLengthPhaseImpedance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="#PerLengthImpedance"/>
+    <rdfs:comment rdf:parseType="Literal">Impedance and admittance parameters per unit length for an n-wire unbalanced line segment. The matrix elements are given by PhaseImpedanceData objects.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#concrete"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- PerLengthPhaseImpedance.conductorCount  [1..1] xsd:integer -->
+  <rdf:Description rdf:about="#PerLengthPhaseImpedance.conductorCount">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">conductorCount</rdfs:label>
+    <rdfs:domain rdf:resource="#PerLengthPhaseImpedance"/>
+    <cims:dataType rdf:resource="#Integer"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <rdfs:comment rdf:parseType="Literal">Number of conductors (including the neutral). Gives the dimension of the square impedance matrix.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       PhaseImpedanceData
+       IEC 61970-301 §4.8  –  one element of the impedance/admittance matrix
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <rdf:Description rdf:about="#PhaseImpedanceData">
+    <rdfs:label xml:lang="en">PhaseImpedanceData</rdfs:label>
+    <rdfs:comment rdf:parseType="Literal">One element of the per-phase impedance/admittance matrix. Row and column indices are 1-based. Only the lower triangle is required for symmetric matrices.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#concrete"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.PerLengthPhaseImpedance  [1..1] association -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.PerLengthPhaseImpedance">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">PerLengthPhaseImpedance</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <rdfs:range rdf:resource="#PerLengthPhaseImpedance"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1"/>
+    <cims:AssociationUsed>Yes</cims:AssociationUsed>
+    <rdfs:comment rdf:parseType="Literal">The impedance matrix this element belongs to.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.row  [1..1] xsd:integer -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.row">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">row</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <cims:dataType rdf:resource="#Integer"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <rdfs:comment rdf:parseType="Literal">Row number for this matrix element. 1-based.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.column  [1..1] xsd:integer -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.column">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">column</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <cims:dataType rdf:resource="#Integer"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <rdfs:comment rdf:parseType="Literal">Column number for this matrix element. 1-based.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.r  [0..1] xsd:float  (resistance per unit length) -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.r">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">r</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Resistance per unit length for this matrix element (Ω/km).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.x  [0..1] xsd:float  (reactance per unit length) -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.x">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">x</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Reactance per unit length for this matrix element (Ω/km).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.b  [0..1] xsd:float  (susceptance per unit length) -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.b">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">b</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Susceptance per unit length for this matrix element (S/km).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- PhaseImpedanceData.g  [0..1] xsd:float  (conductance per unit length) -->
+  <rdf:Description rdf:about="#PhaseImpedanceData.g">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">g</rdfs:label>
+    <rdfs:domain rdf:resource="#PhaseImpedanceData"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Conductance per unit length for this matrix element (S/km).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       EnergyConsumerPhase
+       IEC 61968-13 §4  –  single phase of an unbalanced energy consumer
+       ═══════════════════════════════════════════════════════════════ -->
+
+  <rdf:Description rdf:about="#EnergyConsumerPhase">
+    <rdfs:label xml:lang="en">EnergyConsumerPhase</rdfs:label>
+    <rdfs:subClassOf rdf:resource="#PowerSystemResource"/>
+    <rdfs:comment rdf:parseType="Literal">A single phase of an energy consumer. Used for per-phase load modelling in unbalanced distribution systems.</rdfs:comment>
+    <cims:belongsToCategory rdf:resource="#Package_PhaseExtension"/>
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#concrete"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumerPhase.EnergyConsumer  [1..1] association -->
+  <rdf:Description rdf:about="#EnergyConsumerPhase.EnergyConsumer">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">EnergyConsumer</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumerPhase"/>
+    <rdfs:range rdf:resource="#EnergyConsumer"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1"/>
+    <cims:AssociationUsed>Yes</cims:AssociationUsed>
+    <rdfs:comment rdf:parseType="Literal">The energy consumer to which this phase belongs.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumerPhase.phase  [1..1] SinglePhaseKind -->
+  <rdf:Description rdf:about="#EnergyConsumerPhase.phase">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">phase</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumerPhase"/>
+    <rdfs:range rdf:resource="#SinglePhaseKind"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:1..1"/>
+    <rdfs:comment rdf:parseType="Literal">Phase of this energy consumer phase (A, B, C, N, s1, s2).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumerPhase.p  [0..1] Float  (active power, MW) -->
+  <rdf:Description rdf:about="#EnergyConsumerPhase.p">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">p</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumerPhase"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Active power of the load on this phase (MW). Load sign convention is used.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumerPhase.q  [0..1] Float  (reactive power, MVAr) -->
+  <rdf:Description rdf:about="#EnergyConsumerPhase.q">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">q</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumerPhase"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Reactive power of the load on this phase (MVAr). Load sign convention is used.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumerPhase.pfixed  [0..1] Float  (fixed active power, MW) -->
+  <rdf:Description rdf:about="#EnergyConsumerPhase.pfixed">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">pfixed</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumerPhase"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Active power of the fixed portion of the load on this phase (MW).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+  <!-- EnergyConsumerPhase.qfixed  [0..1] Float  (fixed reactive power, MVAr) -->
+  <rdf:Description rdf:about="#EnergyConsumerPhase.qfixed">
+    <cims:stereotype rdf:resource="http://iec.ch/TC57/NonStandard/UML#attribute"/>
+    <rdfs:label xml:lang="en">qfixed</rdfs:label>
+    <rdfs:domain rdf:resource="#EnergyConsumerPhase"/>
+    <cims:dataType rdf:resource="#Float"/>
+    <cims:multiplicity rdf:resource="http://iec.ch/TC57/1999/rdf-schema-extensions-19990926#M:0..1"/>
+    <rdfs:comment rdf:parseType="Literal">Reactive power of the fixed portion of the load on this phase (MVAr).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+
+</rdf:RDF>

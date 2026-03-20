@@ -1,0 +1,3 @@
+[submodule "cgmes"]
+	path = cgmes
+	url = https://github.com/microgrids-rg-taltech/cgmes_parser.git
